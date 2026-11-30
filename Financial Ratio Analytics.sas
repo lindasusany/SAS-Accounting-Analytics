@@ -24,7 +24,7 @@ that you believe would affect ROA. Create the ratios that are needed for your an
 *Tax Burden * Interest Burden * Operating Margin * Asset Turnover * Equity Multiplier;
 
 data RATIO;
-set HW.funda(keep=gvkey ni pi ebit sale at teq datadate cusip naicsh epspx prcc_f act lct invt cogs dt consol datafmt popsrc indfmt COMPST);
+set HW.funda(keep=gvkey ni pi ebit sale at teq datadate cusip naicsh epspx prcc_f bkvlps act lct invt cogs dt consol datafmt popsrc indfmt COMPST);
 if sale^=0 then 
 	ROE=100*ni/teq;
 	fyear=year(datadate);
